@@ -13,7 +13,7 @@
 
 ## 下载与安装
 
-两端分别安装对应的 APK，无需电脑、Root 或额外安装 scrcpy。下载链接在 [beta1 公开发布](https://github.com/lyxad772-create/Unilink-Next/releases)后生效。
+两端分别安装对应的 APK，无需电脑、Root 或额外安装 scrcpy。下载链接在 [Release](https://github.com/lyxad772-create/Unilink-Next/releases)
 
 | 设备 | 系统要求 | 安装包 |
 | :--- | :--- | :--- |
