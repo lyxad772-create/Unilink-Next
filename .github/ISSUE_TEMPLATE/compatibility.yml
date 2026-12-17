@@ -1,0 +1,69 @@
+name: "设备兼容性"
+description: "报告一个手机与平板的组合是否能用。通过和未通过都欢迎。"
+title: "[兼容性] 手机型号 + 平板型号"
+body:
+  - type: markdown
+    attributes:
+      value: "这是公开反馈，不要粘贴原始日志、配对信息、网络地址、通知、截图或序列号。安全问题请走 Security。"
+  - type: input
+    id: phone
+    attributes:
+      label: 手机型号和系统版本
+      placeholder: "例如：一加 Ace 5 Pro / ColorOS 17"
+    validations:
+      required: true
+  - type: input
+    id: tablet
+    attributes:
+      label: 平板型号和系统版本
+      placeholder: "例如：MatePad 11 (2021) / HarmonyOS 4.3"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 两端应用版本及安装方式
+      placeholder: "例如：手机 beta1 覆盖，平板 beta1 全新安装"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: 结果
+      options:
+        - "已测试的功能均正常"
+        - "能安装，配对未完成"
+        - "能配对，轻窗不可用"
+        - "部分功能异常"
+        - "无法安装或启动"
+    validations:
+      required: true
+  - type: checkboxes
+    id: passes
+    attributes:
+      label: 已经实测通过的项目
+      description: "没测过或未通过请留空。"
+      options:
+        - label: "权限引导与身份确认"
+        - label: "扫码绑定无线调试"
+        - label: "手动绑定无线调试"
+        - label: "主屏控制"
+        - label: "计算器副屏"
+        - label: "手机接管及手动关窗"
+        - label: "多窗并行"
+        - label: "选取栏缩放及横竖屏"
+        - label: "声音转发"
+        - label: "真实通知同步"
+        - label: "断线后重新发现"
+  - type: textarea
+    id: notes
+    attributes:
+      label: 复现步骤或补充说明
+      description: "如未通过，请注明卡在哪一步、兼容模式是否开启、应用显示的结果码。只填写脱敏信息。"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前确认
+      options:
+        - label: "我已移除个人信息、配对凭据和原始日志。"
+          required: true

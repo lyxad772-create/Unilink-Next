@@ -1,0 +1,56 @@
+name: "故障反馈"
+description: "一个问题一条记录，尽量提供可重复的步骤。"
+title: "[故障] "
+body:
+  - type: markdown
+    attributes:
+      value: "此处公开可见。未经授权的控制、配对漏洞或隐私泄露，请按 SECURITY.md 私下反馈。"
+  - type: input
+    id: versions
+    attributes:
+      label: 双端版本、机型及系统版本
+      placeholder: "手机 beta1 / 机型 / 系统；平板 beta1 / 机型 / 系统"
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: 发生在哪一步
+      options:
+        - "安装或权限引导"
+        - "设备发现及配对"
+        - "快捷栏或主题"
+        - "主屏控制"
+        - "副屏、接管或多窗"
+        - "声音、触控或旋转"
+        - "通知或文字接力"
+        - "断线与重连"
+        - "其他"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样重现
+      description: "注明首次安装还是覆盖更新，重现频率，如涉及副屏请说明兼容模式是否开启。"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期待发生什么，实际发生什么
+      placeholder: "例如：手机应接管计算器；轻窗关闭约两秒后，手机自动回到桌面。"
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: "诊断结果码（可选）"
+      description: "从设置中的「诊断与反馈」查看，仅摘录无隐私的结果码，不要附报告。"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前确认
+      options:
+        - label: "不含配对码、二维码、指纹、地址、个人消息、私人截图或原始日志。"
+          required: true
