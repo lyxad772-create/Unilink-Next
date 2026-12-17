@@ -1,0 +1,20 @@
+# This is a documentation-only distribution repository. Assets belong in Releases.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/PRIVACY.md
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+!/docs/SETUP.md
+!/docs/TESTING.md
+!/docs/VERIFY.md
+!/docs/THIRD_PARTY_NOTICES.txt
+!/docs/SHA256SUMS.txt
+!/docs/unilink.svg
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/compatibility.yml
+!/.github/ISSUE_TEMPLATE/bug.yml
+!/.github/ISSUE_TEMPLATE/config.yml
