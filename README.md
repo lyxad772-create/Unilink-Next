@@ -13,12 +13,12 @@
 
 ## 下载与安装
 
-两端分别安装对应的 APK，无需电脑、Root 或额外安装 scrcpy。下载链接在 [Release](https://github.com/lyxad772-create/Unilink-Next/releases)
+两端分别安装对应的 APK，无需电脑、Root 或额外安装 scrcpy。下载链接在 [Releases](https://github.com/lyxad772-create/Unilink-Next/releases)
 
 | 设备 | 系统要求 | 安装包 |
 | :--- | :--- | :--- |
-| 手机（分享端） | Android 12 及以上，必须支持无线调试 | [手机端 APK · 2.28 MiB](https://github.com/lyxad772-create/Unilink-Next/releases/download/beta1/UniLink-Phone-beta1.apk) |
-| 平板（控制端） | Android 10 及以上，支持悬浮窗 | [平板端 APK · 29.74 MiB](https://github.com/lyxad772-create/Unilink-Next/releases/download/beta1/UniLink-Tablet-beta1.apk) |
+| 手机（分享端） | Android 12 及以上，必须支持无线调试 | [手机端 APK](https://github.com/lyxad772-create/Unilink-Next/releases/download/beta1/UniLink-Phone-beta1.apk) |
+| 平板（控制端） | Android 10 及以上，支持悬浮窗 | [平板端 APK](https://github.com/lyxad772-create/Unilink-Next/releases/download/beta1/UniLink-Tablet-beta1.apk) |
 
 [双端安装包及文档（ZIP）](https://github.com/lyxad772-create/Unilink-Next/releases/download/beta1/UniLink-Next-beta1.zip) · [安装包校验](docs/VERIFY.md)
 
