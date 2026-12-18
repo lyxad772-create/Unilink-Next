@@ -1,4 +1,4 @@
-﻿UniLink Next · beta1 · 开源组件与来源
+﻿UniLink Next · beta 1.10 · 开源组件与来源
 通知同步参考 LanNotifySync 2.0.1。以下为平板端随附组件说明和许可原文。此内测版非上游官方发行。
 
 ---- Scrcpy Android 3.5.7 ----

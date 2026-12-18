@@ -4,12 +4,23 @@ title: "[故障] "
 body:
   - type: markdown
     attributes:
-      value: "此处公开可见。未经授权的控制、配对漏洞或隐私泄露，请按 SECURITY.md 私下反馈。"
+      value: "此处公开可见。未经授权的控制、配对漏洞或隐私泄露，请参阅 SECURITY.md，勿在此公开提交。"
   - type: input
     id: versions
     attributes:
       label: 双端版本、机型及系统版本
-      placeholder: "手机 beta1 / 机型 / 系统；平板 beta1 / 机型 / 系统"
+      placeholder: "手机 beta 1.10 / 机型 / 系统；平板 beta 1.10 / 机型 / 系统"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 投屏方式
+      options:
+        - "无线调试（扫码或手动配对）"
+        - "Root 协同"
+        - "两种方式都试过"
+        - "未到连接步骤或与连接无关"
     validations:
       required: true
   - type: dropdown
@@ -19,6 +30,7 @@ body:
       options:
         - "安装或权限引导"
         - "设备发现及配对"
+        - "Root 协同授权或恢复"
         - "快捷栏或主题"
         - "主屏控制"
         - "副屏、接管或多窗"

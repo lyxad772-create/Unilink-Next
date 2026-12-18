@@ -4,7 +4,7 @@ title: "[兼容性] 手机型号 + 平板型号"
 body:
   - type: markdown
     attributes:
-      value: "这是公开反馈，不要粘贴原始日志、配对信息、网络地址、通知、截图或序列号。安全问题请走 Security。"
+      value: "这是公开反馈，不要粘贴原始日志、配对信息、网络地址、通知、截图或序列号。安全问题请参阅 SECURITY.md。"
   - type: input
     id: phone
     attributes:
@@ -23,7 +23,18 @@ body:
     id: versions
     attributes:
       label: 两端应用版本及安装方式
-      placeholder: "例如：手机 beta1 覆盖，平板 beta1 全新安装"
+      placeholder: "例如：手机 beta 1.10 覆盖，平板 beta 1.10 全新安装"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 投屏方式
+      options:
+        - "无线调试（扫码或手动配对）"
+        - "Root 协同"
+        - "两种方式都试过"
+        - "未到连接步骤或与连接无关"
     validations:
       required: true
   - type: dropdown
@@ -47,6 +58,8 @@ body:
         - label: "权限引导与身份确认"
         - label: "扫码绑定无线调试"
         - label: "手动绑定无线调试"
+        - label: "Root 协同授权与连接"
+        - label: "重新打开手机端后恢复 Root 协同"
         - label: "主屏控制"
         - label: "计算器副屏"
         - label: "手机接管及手动关窗"
