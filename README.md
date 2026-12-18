@@ -2,7 +2,7 @@
 
 <h1 align="center">UniLink Next</h1>
 <p align="center">在平板上独立操作手机应用，手机主屏可同时使用。</p>
-<p align="center"><b>　|　Android 局域网协同　|　兼容性测试版</p>
+<p align="center"><b>　Android 局域网协同　|　兼容性测试版</p>
 
 ## 主要功能
 
