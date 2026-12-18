@@ -35,8 +35,6 @@
 
 ## 兼容性与反馈
 
-beta 1.04 已在一加 Ace 5 Pro 与华为 MatePad 11（2021）上验证覆盖安装和主题切换，其他机型仍需测试。部分系统可能在关窗、接管或断线时结束应用页面，测试前请保存进度。
-
 [连接指南](docs/SETUP.md) · [测试与排障](docs/TESTING.md) · [提交兼容性报告或故障反馈](https://github.com/lyxad772-create/Unilink-Next/issues/new/choose)
 
 ---
